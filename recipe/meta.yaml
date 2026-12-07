@@ -1,5 +1,5 @@
 {% set name = "cuda-cudart" %}
-{% set version = "13.5.37" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -15,11 +15,11 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "26ca1b8963ce1b73e0e77113c711730545cacaaee7233c0526477d96d4c621fe" %}  # [linux64]
-{% set sha256 = "9da80d6aa87f5bc46971c1343024f30a850aca9aac03da95219880aaf854154f" %}  # [aarch64 and arm_variant_type=="sbsa"]
+{% set sha256 = "f1d6e5fa74d91c7c18ebeeb13d0067530ad288b6b173b643167a97b8870a3826" %}  # [linux64]
+{% set sha256 = "42f1947f492108f78810b4e8c02cab1325724f5739218f2f5406f0a036992c88" %}  # [aarch64 and arm_variant_type=="sbsa"]
 #{% set sha256 = "0cdd73d11885062daf3aa98ad4d7b8bd84f89b398be11f7054edea9ed31f597d" %}  # [aarch64 and arm_variant_type=="tegra"]
-{% set sha256 = "ef9747b13bd2c2c199a5f2756b56c94d0b5acf04556ce95ef4649122ee9b752a" %}  # [win64]
-{% set sha256 = "2327bb5c60b24dfdfec4ab12504afc32d93eb22b35c116d1ba8a6f63648e2376" %}  # [win and arm64]
+{% set sha256 = "63e35198e7eb0a07d109dd57806eeadc35df4234b18a0005e95243268a6309fa" %}  # [win64]
+{% set sha256 = "980c3bce1cbd91c662bfabf8206e6ac09492144110fcecd3fee03468eb7ada4a" %}  # [win and arm64]
 
 package:
   name: cuda-cudart-split
